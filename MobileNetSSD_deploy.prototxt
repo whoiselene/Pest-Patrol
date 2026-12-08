@@ -5,6 +5,7 @@ input_shape {
   dim: 3
   dim: 300
   dim: 300
+
 }
 layer {
   name: "conv0"
